@@ -1,0 +1,15 @@
+import Image from "next/image";
+import MotionTransition from "./transition-component";
+
+const AvatarService =()=>{
+    return(
+        <MotionTransition position="right" className="bottom-0 let-0 hidden md:inline-block md:absolute" >
+            <Image src="/services.png" width={300} height={300} 
+            className="w-[350px] h-full" alt="Avatar"/>
+        
+        </MotionTransition>
+
+    )
+}
+
+export default AvatarService;
